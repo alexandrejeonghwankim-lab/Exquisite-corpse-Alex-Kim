@@ -1,6 +1,6 @@
-# The goal
+# Story of a bear in Belgium
 
 
 
-Want to work in data industry soon in the future (after 7 months)
+once upon a time there was a bear from the Forest near Ixelles. The bear was always crazy in eating honey
 
